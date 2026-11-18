@@ -1,26 +1,44 @@
 {
   "metadata": {
-    "generated_at": "2026-11-12T09:46:25.851Z",
+    "generated_at": "2026-11-18T19:28:41.045Z",
     "source": "ESMA MiCA Interim Register",
-    "total_casps": 404,
+    "total_casps": 405,
     "scrape_success_rate": 0.88,
     "llm_classification_rate": 1
   },
   "changes": {
-    "previous_generated_at": "2026-11-01T11:59:38.742Z",
-    "previous_total": 389,
-    "current_total": 404,
+    "previous_generated_at": "2026-11-12T09:46:25.851Z",
+    "previous_total": 404,
+    "current_total": 405,
     "added": [
       {
-        "id": "eda4e1ab",
-        "lei": "529900EEGMA1G5Y2DT85",
-        "legal_name": "Transak GmbH",
-        "commercial_name": "Transak",
-        "home_country": "AT",
-        "competent_authority": "Austrian Financial Market Authority (FMA)",
-        "auth_date": "2026-11-10",
+        "id": "84949b8f",
+        "lei": "529900U2YWMWH2WVJA75",
+        "legal_name": "Volksbank Magdeburg eG",
+        "commercial_name": "Volksbank Magdeburg eG",
+        "home_country": "DE",
+        "competent_authority": "Federal Financial Supervisory Authority (BaFin)",
+        "auth_date": "2026-10-23",
         "services": [
-          "c"
+          "e"
+        ],
+        "passporting_countries": [
+          "DE"
+        ]
+      },
+      {
+        "id": "27647ea3",
+        "lei": "254900QWGNL1STBZDC19",
+        "legal_name": "Uphold Digital Assets Europe, Unipessoal Lda",
+        "commercial_name": null,
+        "home_country": "PT",
+        "competent_authority": "Banco de Portugal",
+        "auth_date": "2026-11-11",
+        "services": [
+          "a",
+          "c",
+          "d",
+          "j"
         ],
         "passporting_countries": [
           "AT",
@@ -54,197 +72,22 @@
           "SI",
           "SK"
         ]
-      },
+      }
+    ],
+    "removed": [
       {
-        "id": "0b4fc89a",
-        "lei": "213800HP6KZ9XS1D1U57",
-        "legal_name": "VSMARKETS LTD",
-        "commercial_name": null,
-        "home_country": "CY",
-        "competent_authority": "Cyprus Securities and Exchange Commission (CySEC)",
-        "auth_date": "2026-11-02",
+        "id": "b0c16f7b",
+        "lei": "529900OSVFQK3XISEQ85",
+        "legal_name": "ILIRIKA borzno posredniška hiša d.d.",
+        "commercial_name": "Ilirika",
+        "home_country": "SI",
+        "competent_authority": "Securities Market Agency (ATVP)",
+        "auth_date": "2025-10-04",
         "services": [
           "a",
-          "c",
-          "d",
           "e",
           "g",
-          "j"
-        ],
-        "passporting_countries": [
-          "CY"
-        ]
-      },
-      {
-        "id": "556d11a3",
-        "lei": "529900V2CC4NGZDBFK67",
-        "legal_name": "Capricorn Capital GmbH & Co. KG",
-        "commercial_name": "Capricorn Capital GmbH & Co. KG",
-        "home_country": "DE",
-        "competent_authority": "Federal Financial Supervisory Authority (BaFin)",
-        "auth_date": "2026-02-23",
-        "services": [
-          "h",
           "i"
-        ],
-        "passporting_countries": [
-          "DE"
-        ]
-      },
-      {
-        "id": "0515a169",
-        "lei": "529900S90ZQ3HED40876",
-        "legal_name": "Raiffeisenbank Aresing-Gerolsbach eG",
-        "commercial_name": "Raiffeisenbank Aresing-Gerolsbach eG",
-        "home_country": "DE",
-        "competent_authority": "Federal Financial Supervisory Authority (BaFin)",
-        "auth_date": "2026-11-10",
-        "services": [
-          "e"
-        ],
-        "passporting_countries": [
-          "DE"
-        ]
-      },
-      {
-        "id": "9fce7a1a",
-        "lei": "5299008B0QO7XEHUSF18",
-        "legal_name": "Raiffeisenbank Landshuter Land eG",
-        "commercial_name": "Raiffeisenbank Landshuter Land eG",
-        "home_country": "DE",
-        "competent_authority": "Federal Financial Supervisory Authority (BaFin)",
-        "auth_date": "2026-12-03",
-        "services": [
-          "e"
-        ],
-        "passporting_countries": [
-          "DE"
-        ]
-      },
-      {
-        "id": "9264cbd7",
-        "lei": "529900U7HFGPGXW9JB86",
-        "legal_name": "Volksbank Erft eG",
-        "commercial_name": "Volksbank Erft eG",
-        "home_country": "DE",
-        "competent_authority": "Federal Financial Supervisory Authority (BaFin)",
-        "auth_date": "2026-11-12",
-        "services": [
-          "e"
-        ],
-        "passporting_countries": [
-          "DE"
-        ]
-      },
-      {
-        "id": "d0fd495d",
-        "lei": "529900AOT7DX392W5U75",
-        "legal_name": "Volksbank Ettlingen eG",
-        "commercial_name": "Volksbank Ettlingen eG",
-        "home_country": "DE",
-        "competent_authority": "Federal Financial Supervisory Authority (BaFin)",
-        "auth_date": "2026-11-09",
-        "services": [
-          "e"
-        ],
-        "passporting_countries": [
-          "DE"
-        ]
-      },
-      {
-        "id": "d49d7d37",
-        "lei": "529900LZDW2COOVSK824",
-        "legal_name": "VR Bank Amberg-Sulzbach eG",
-        "commercial_name": "VR Bank Amberg-Sulzbach eG",
-        "home_country": "DE",
-        "competent_authority": "Federal Financial Supervisory Authority (BaFin)",
-        "auth_date": "2026-10-02",
-        "services": [
-          "e"
-        ],
-        "passporting_countries": [
-          "DE"
-        ]
-      },
-      {
-        "id": "ea5bfc28",
-        "lei": "5299009EELDZG8AZOX61",
-        "legal_name": "VR-Bank Ostalb eG",
-        "commercial_name": "VR-Bank Ostalb eG",
-        "home_country": "DE",
-        "competent_authority": "Federal Financial Supervisory Authority (BaFin)",
-        "auth_date": "2026-11-02",
-        "services": [
-          "e"
-        ],
-        "passporting_countries": [
-          "DE"
-        ]
-      },
-      {
-        "id": "8eaffb3a",
-        "lei": "529900C850VGJ80C6E84",
-        "legal_name": "VR-Bank Passau eG",
-        "commercial_name": "VR-Bank Passau eG",
-        "home_country": "DE",
-        "competent_authority": "Federal Financial Supervisory Authority (BaFin)",
-        "auth_date": "2026-12-07",
-        "services": [
-          "e"
-        ],
-        "passporting_countries": [
-          "DE"
-        ]
-      },
-      {
-        "id": "efd96afe",
-        "lei": "54930056IRBXK0Q1FP96",
-        "legal_name": "ABANCA CORPORACION BANCARIA, S.A.",
-        "commercial_name": "ABANCA",
-        "home_country": "ES",
-        "competent_authority": "Comision Nacional del Mercado de Valores (CNMV)",
-        "auth_date": "2026-11-06",
-        "services": [
-          "a",
-          "g",
-          "j"
-        ],
-        "passporting_countries": [
-          "ES"
-        ]
-      },
-      {
-        "id": "cfaeeb53",
-        "lei": "984500B702FE8F637752",
-        "legal_name": "Tiwala Solutions Korlátolt Felelősségű Társaság",
-        "commercial_name": "CoinCash",
-        "home_country": "HU",
-        "competent_authority": "Central Bank of Hungary (MNB)",
-        "auth_date": "2026-07-20",
-        "services": [
-          "a",
-          "c",
-          "d",
-          "h",
-          "i",
-          "j"
-        ],
-        "passporting_countries": [
-          "HU"
-        ]
-      },
-      {
-        "id": "57b1e80e",
-        "lei": "894500HTR904ROVYPH84",
-        "legal_name": "UAB DriveWealth Europe",
-        "commercial_name": "DriveWealth",
-        "home_country": "LT",
-        "competent_authority": "Bank of Lithuania (LSC)",
-        "auth_date": "2026-11-09",
-        "services": [
-          "a",
-          "e",
-          "g"
         ],
         "passporting_countries": [
           "AT",
@@ -265,6 +108,7 @@
           "IS",
           "IT",
           "LI",
+          "LT",
           "LU",
           "LV",
           "MT",
@@ -277,156 +121,9 @@
           "SI",
           "SK"
         ]
-      },
-      {
-        "id": "40f6bc63",
-        "lei": "21380099RT73NFBYS559",
-        "legal_name": "Sparkasse Bank Malta Plc",
-        "commercial_name": "Sparkasse Bank Malta Plc",
-        "home_country": "MT",
-        "competent_authority": "Malta Financial Services Authority (MFSA)",
-        "auth_date": "2026-10-02",
-        "services": [
-          "a",
-          "e",
-          "g"
-        ],
-        "passporting_countries": [
-          "MT"
-        ]
-      },
-      {
-        "id": "34c9dd59",
-        "lei": "3157002JBFAI478MD587",
-        "legal_name": "Tatra banka, a.s.",
-        "commercial_name": "Tatra banka",
-        "home_country": "SK",
-        "competent_authority": "National Bank of Slovakia (NBS)",
-        "auth_date": "2026-08-31",
-        "services": [
-          "e"
-        ],
-        "passporting_countries": [
-          "SK"
-        ]
       }
     ],
-    "removed": [],
-    "modified": [
-      {
-        "id": "c4acda17",
-        "lei": "894500C1QM5XBU31PT95",
-        "legal_name": "DonauCapital Wertpapier GmbH",
-        "commercial_name": "DonauCapital Wertpapier GmbH",
-        "home_country": "DE",
-        "fields": [
-          {
-            "field": "passporting_countries",
-            "from": [
-              "DE"
-            ],
-            "to": [
-              "BE",
-              "DE",
-              "ES",
-              "FR",
-              "NL"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "fbe0fec2",
-        "lei": "9598005WW6HZ4V82BZ26",
-        "legal_name": "BASQUE PAY S.L.",
-        "commercial_name": "FAZIL CRYPTO",
-        "home_country": "ES",
-        "fields": [
-          {
-            "field": "passporting_countries",
-            "from": [
-              "ES"
-            ],
-            "to": [
-              "AT",
-              "BE",
-              "BG",
-              "CY",
-              "CZ",
-              "DE",
-              "DK",
-              "EE",
-              "ES",
-              "FI",
-              "FR",
-              "GR",
-              "HR",
-              "HU",
-              "IE",
-              "IS",
-              "IT",
-              "LI",
-              "LT",
-              "LU",
-              "LV",
-              "MT",
-              "NL",
-              "NO",
-              "PL",
-              "PT",
-              "RO",
-              "SE",
-              "SI",
-              "SK"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "8c15c273",
-        "lei": "894500R6HJP62BZX4M89",
-        "legal_name": "UAB Micar assets",
-        "commercial_name": "Micar Assets",
-        "home_country": "LT",
-        "fields": [
-          {
-            "field": "passporting_countries",
-            "from": [],
-            "to": [
-              "AT",
-              "BE",
-              "BG",
-              "CY",
-              "CZ",
-              "DE",
-              "DK",
-              "EE",
-              "ES",
-              "FI",
-              "FR",
-              "GR",
-              "HR",
-              "HU",
-              "IE",
-              "IS",
-              "IT",
-              "LI",
-              "LU",
-              "LV",
-              "MT",
-              "NL",
-              "NO",
-              "PL",
-              "PT",
-              "RO",
-              "SE",
-              "SI",
-              "SK"
-            ]
-          }
-        ]
-      }
-    ]
+    "modified": []
   },
   "casps": [
     {
@@ -950,7 +647,7 @@
       "commercial_name": "WhiteBIT EU",
       "home_country": "AT",
       "competent_authority": "Austrian Financial Market Authority (FMA)",
-      "address": "Stella-Klein-Löw-Weg 8\n1020 Vienna, Austria",
+      "address": "Stella-Klein-Löw-Weg 8 1020 Vienna, Austria",
       "website": "https://whitebit.eu",
       "website_platform": null,
       "auth_date": "2026-06-18",
@@ -8591,6 +8288,38 @@
       "confidence": "medium",
       "brief_description": "Raiffeisenbank Aresing-Gerolsbach eG is a traditional German cooperative retail bank that has registered as a CASP under MiCA to offer crypto-asset order execution services alongside its conventional banking and investment products.",
       "classification_date": "2026-11-12",
+      "llm_model": "claude-sonnet-4-6"
+    },
+    {
+      "id": "84949b8f",
+      "lei": "529900U2YWMWH2WVJA75",
+      "legal_name": "Volksbank Magdeburg eG",
+      "commercial_name": "Volksbank Magdeburg eG",
+      "home_country": "DE",
+      "competent_authority": "Federal Financial Supervisory Authority (BaFin)",
+      "address": "Breiter Weg 212, 39104 Magdeburg",
+      "website": "https://www.volksbank-magdeburg.de",
+      "website_platform": null,
+      "auth_date": "2026-10-23",
+      "auth_end_date": null,
+      "services": [
+        "e"
+      ],
+      "passporting_countries": [
+        "DE"
+      ],
+      "last_update": "2026-10-23",
+      "comments": null,
+      "entity_type": "bank",
+      "target_segments": [
+        "retail"
+      ],
+      "primary_products": [
+        "spot_exchange"
+      ],
+      "confidence": "medium",
+      "brief_description": "Volksbank Magdeburg eG is a German cooperative retail bank that has registered under MiCA to offer crypto-asset order execution services to its existing retail customer base.",
+      "classification_date": "2026-11-18",
       "llm_model": "claude-sonnet-4-6"
     },
     {
@@ -18104,8 +17833,8 @@
       "passporting_countries": [
         "MT"
       ],
-      "last_update": "2026-10-02",
-      "comments": "The acknowledgment for the MiCA Notification letter by the MFSA was sent to Sparaksse Bank on 02/10/2026 . MFSA Banking Supervision is currently awaiting a reply from the bank in terms of the post-commencment of business conditions.",
+      "last_update": "2026-11-18",
+      "comments": null,
       "entity_type": "bank",
       "target_segments": [
         "retail",
@@ -18292,7 +18021,7 @@
       "id": "79253d32",
       "lei": "549300OOZDNZ3F2XJW21",
       "legal_name": "Hidden Road Partners CIV NL B.V.",
-      "commercial_name": "Hidden Road Partners CIV NL B.V.",
+      "commercial_name": "Hidden Road Partners CIV NL B.V. | Ripple Prime",
       "home_country": "NL",
       "competent_authority": "Netherlands Authority for the Financial Markets (AFM)",
       "address": "Gustav Mahlerplein 28 - Unit 7.13 - 1082 MA Amsterdam - The Netherlands",
@@ -18337,7 +18066,7 @@
         "SI",
         "SK"
       ],
-      "last_update": "2024-12-30",
+      "last_update": "2026-11-17",
       "comments": null,
       "entity_type": "crypto_native",
       "target_segments": [
@@ -20129,22 +19858,22 @@
       "llm_model": "claude-sonnet-4-6"
     },
     {
-      "id": "b0c16f7b",
-      "lei": "529900OSVFQK3XISEQ85",
-      "legal_name": "ILIRIKA borzno posredniška hiša d.d.",
-      "commercial_name": "Ilirika",
-      "home_country": "SI",
-      "competent_authority": "Securities Market Agency (ATVP)",
-      "address": "Slovenska cesta 54A 1000 Ljubljana Slovenia",
-      "website": "https://www.ilirika.si",
+      "id": "27647ea3",
+      "lei": "254900QWGNL1STBZDC19",
+      "legal_name": "Uphold Digital Assets Europe, Unipessoal Lda",
+      "commercial_name": null,
+      "home_country": "PT",
+      "competent_authority": "Banco de Portugal",
+      "address": "Praça Conde Agrolongo, Nº27, 1º 4700-312 Braga",
+      "website": "https://uphold.com",
       "website_platform": null,
-      "auth_date": "2025-10-04",
+      "auth_date": "2026-11-11",
       "auth_end_date": null,
       "services": [
         "a",
-        "e",
-        "g",
-        "i"
+        "c",
+        "d",
+        "j"
       ],
       "passporting_countries": [
         "AT",
@@ -20178,22 +19907,22 @@
         "SI",
         "SK"
       ],
-      "last_update": "2026-08-25",
+      "last_update": "2026-11-11",
       "comments": null,
-      "entity_type": "investment_firm",
+      "entity_type": "crypto_native",
       "target_segments": [
-        "retail",
-        "professional"
+        "retail"
       ],
       "primary_products": [
-        "custody",
         "spot_exchange",
-        "portfolio_management",
-        "advisory"
+        "custody",
+        "staking",
+        "payment_services",
+        "savings_investment"
       ],
       "confidence": "high",
-      "brief_description": "Ilirika is a Slovenian investment firm and stockbroker with 30+ years of experience that has expanded into MiCA-regulated crypto-asset services including custody, order execution, and portfolio management, offered alongside its traditional securities brokerage and wealth management business.",
-      "classification_date": "2026-09-26",
+      "brief_description": "Uphold is a crypto-native multi-asset digital trading platform founded in 2015 that enables retail users to trade anything-to-anything across 300+ cryptocurrencies, stablecoins, and commodities, while also offering custody, staking rewards, and cross-border payment services across 140+ countries.",
+      "classification_date": "2026-11-18",
       "llm_model": "claude-sonnet-4-6"
     },
     {
@@ -20956,9 +20685,9 @@
       "population": 84000000,
       "gdp_eur": 4100000000000,
       "eea": true,
-      "registered_casps": 127,
-      "passported_casps": 323,
-      "total_casps": 450
+      "registered_casps": 128,
+      "passported_casps": 324,
+      "total_casps": 452
     },
     "GR": {
       "name": "Greece",
@@ -21096,9 +20825,9 @@
       "population": 10400000,
       "gdp_eur": 260000000000,
       "eea": true,
-      "registered_casps": 1,
+      "registered_casps": 2,
       "passported_casps": 197,
-      "total_casps": 198
+      "total_casps": 199
     },
     "RO": {
       "name": "Romania",
@@ -21126,9 +20855,9 @@
       "population": 2100000,
       "gdp_eur": 62000000000,
       "eea": true,
-      "registered_casps": 5,
+      "registered_casps": 4,
       "passported_casps": 189,
-      "total_casps": 194
+      "total_casps": 193
     },
     "ES": {
       "name": "Spain",
