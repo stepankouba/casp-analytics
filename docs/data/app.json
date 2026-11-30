@@ -1,24 +1,24 @@
 {
   "metadata": {
-    "generated_at": "2026-11-18T19:28:41.045Z",
+    "generated_at": "2026-11-30T20:45:11.241Z",
     "source": "ESMA MiCA Interim Register",
-    "total_casps": 405,
-    "scrape_success_rate": 0.88,
+    "total_casps": 412,
+    "scrape_success_rate": 0.89,
     "llm_classification_rate": 1
   },
   "changes": {
-    "previous_generated_at": "2026-11-12T09:46:25.851Z",
-    "previous_total": 404,
-    "current_total": 405,
+    "previous_generated_at": "2026-11-18T19:28:41.045Z",
+    "previous_total": 405,
+    "current_total": 412,
     "added": [
       {
-        "id": "84949b8f",
-        "lei": "529900U2YWMWH2WVJA75",
-        "legal_name": "Volksbank Magdeburg eG",
-        "commercial_name": "Volksbank Magdeburg eG",
+        "id": "564aa73e",
+        "lei": "529900DXTOU2U9IZDY54",
+        "legal_name": "meine Volksbank Raiffeisenbank eG",
+        "commercial_name": "meine Volksbank Raiffeisenbank eG",
         "home_country": "DE",
         "competent_authority": "Federal Financial Supervisory Authority (BaFin)",
-        "auth_date": "2026-10-23",
+        "auth_date": "2026-11-18",
         "services": [
           "e"
         ],
@@ -27,54 +27,83 @@
         ]
       },
       {
-        "id": "27647ea3",
-        "lei": "254900QWGNL1STBZDC19",
-        "legal_name": "Uphold Digital Assets Europe, Unipessoal Lda",
-        "commercial_name": null,
-        "home_country": "PT",
-        "competent_authority": "Banco de Portugal",
-        "auth_date": "2026-11-11",
+        "id": "4e4d1760",
+        "lei": "5299002L2ADKMUUHYE52",
+        "legal_name": "Volksbank Plochingen eG",
+        "commercial_name": "Volksbank Plochingen eG",
+        "home_country": "DE",
+        "competent_authority": "Federal Financial Supervisory Authority (BaFin)",
+        "auth_date": "2026-11-24",
+        "services": [
+          "e"
+        ],
+        "passporting_countries": [
+          "DE"
+        ]
+      },
+      {
+        "id": "9f713b65",
+        "lei": "529900S5P5N8SBXTZG56",
+        "legal_name": "Volksbank Vechta eG",
+        "commercial_name": "Volksbank Vechta eG",
+        "home_country": "DE",
+        "competent_authority": "Federal Financial Supervisory Authority (BaFin)",
+        "auth_date": "2026-11-12",
+        "services": [
+          "e"
+        ],
+        "passporting_countries": [
+          "DE"
+        ]
+      },
+      {
+        "id": "fd46c2ac",
+        "lei": "529900TW43QJ0F6TWD45",
+        "legal_name": "VR-Bank Ismaning Hallbergmoos Neufahrn eG",
+        "commercial_name": "VR-Bank Ismaning Hallbergmoos Neufahrn eG",
+        "home_country": "DE",
+        "competent_authority": "Federal Financial Supervisory Authority (BaFin)",
+        "auth_date": "2026-11-25",
+        "services": [
+          "e"
+        ],
+        "passporting_countries": [
+          "DE"
+        ]
+      },
+      {
+        "id": "6c47cd65",
+        "lei": "95980056YZ3H2T2ADP41",
+        "legal_name": "VENGA EUROPE, S.L.",
+        "commercial_name": "VENGA",
+        "home_country": "ES",
+        "competent_authority": "Comision Nacional del Mercado de Valores (CNMV)",
+        "auth_date": "2026-11-20",
         "services": [
           "a",
-          "c",
-          "d",
+          "e",
           "j"
         ],
         "passporting_countries": [
-          "AT",
-          "BE",
-          "BG",
-          "CY",
-          "CZ",
           "DE",
-          "DK",
-          "EE",
           "ES",
-          "FI",
           "FR",
-          "GR",
-          "HR",
-          "HU",
-          "IE",
-          "IS",
-          "IT",
-          "LI",
-          "LT",
-          "LU",
-          "LV",
-          "MT",
-          "NL",
-          "NO",
-          "PL",
-          "PT",
-          "RO",
-          "SE",
-          "SI",
-          "SK"
+          "PL"
         ]
-      }
-    ],
-    "removed": [
+      },
+      {
+        "id": "46bf978d",
+        "lei": "984500503M8DF9A49333",
+        "legal_name": "Altery Connect EU B.V.",
+        "commercial_name": "Altery Connect EU B.V.",
+        "home_country": "NL",
+        "competent_authority": "Netherlands Authority for the Financial Markets (AFM)",
+        "auth_date": "2026-11-23",
+        "services": [
+          "c"
+        ],
+        "passporting_countries": []
+      },
       {
         "id": "b0c16f7b",
         "lei": "529900OSVFQK3XISEQ85",
@@ -123,7 +152,285 @@
         ]
       }
     ],
-    "modified": []
+    "removed": [],
+    "modified": [
+      {
+        "id": "b0fb0e37",
+        "lei": "391200EYHDBM1YQI7A32",
+        "legal_name": "DLT Securities GmbH",
+        "commercial_name": "DLT Securities GmbH",
+        "home_country": "DE",
+        "fields": [
+          {
+            "field": "passporting_countries",
+            "from": [
+              "AT",
+              "BE",
+              "BG",
+              "CY",
+              "CZ",
+              "DE",
+              "DK",
+              "EE",
+              "ES",
+              "FI",
+              "FR",
+              "HR",
+              "HU",
+              "IE",
+              "IS",
+              "IT",
+              "LI",
+              "LT",
+              "LU",
+              "MT",
+              "NL",
+              "NO",
+              "PL",
+              "PT",
+              "RO",
+              "SE",
+              "SI",
+              "SK"
+            ],
+            "to": [
+              "AT",
+              "BE",
+              "BG",
+              "CY",
+              "CZ",
+              "DE",
+              "DK",
+              "EE",
+              "ES",
+              "FI",
+              "FR",
+              "GR",
+              "HR",
+              "HU",
+              "IE",
+              "IS",
+              "IT",
+              "LI",
+              "LT",
+              "LU",
+              "LV",
+              "MT",
+              "NL",
+              "NO",
+              "PL",
+              "PT",
+              "RO",
+              "SE",
+              "SI",
+              "SK"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "49cd9d66",
+        "lei": "959800BLRZ4Z36U5HK79",
+        "legal_name": "PRAKMA MARKETS S.L.",
+        "commercial_name": "GOIN CRYPTO",
+        "home_country": "ES",
+        "fields": [
+          {
+            "field": "passporting_countries",
+            "from": [
+              "ES",
+              "FR",
+              "IT"
+            ],
+            "to": [
+              "AT",
+              "BE",
+              "BG",
+              "CY",
+              "CZ",
+              "DE",
+              "DK",
+              "EE",
+              "ES",
+              "FI",
+              "FR",
+              "GR",
+              "HR",
+              "HU",
+              "IE",
+              "IT",
+              "LT",
+              "LU",
+              "LV",
+              "MT",
+              "NL",
+              "PL",
+              "PT",
+              "RO",
+              "SE",
+              "SI",
+              "SK"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fb8cef6f",
+        "lei": "7245009PUAT6U71IXZ51",
+        "legal_name": "Change Securities B.V.",
+        "commercial_name": "Change | Change Invest | getchange.com | ChangePro | changeinvest.com | AgenaTrader | agenatrader.com| TradersYard | tradersyard.com",
+        "home_country": "NL",
+        "fields": [
+          {
+            "field": "passporting_countries",
+            "from": [
+              "NL"
+            ],
+            "to": [
+              "AT",
+              "BG",
+              "CY",
+              "CZ",
+              "DE",
+              "DK",
+              "EE",
+              "ES",
+              "FI",
+              "FR",
+              "GR",
+              "HR",
+              "HU",
+              "IE",
+              "IS",
+              "IT",
+              "LI",
+              "LT",
+              "LU",
+              "LV",
+              "MT",
+              "NL",
+              "NO",
+              "PL",
+              "PT",
+              "RO",
+              "SE",
+              "SI",
+              "SK"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "4e8d774d",
+        "lei": "724500QZRWKCU8D2L569",
+        "legal_name": "Digital Currency Services B.V.",
+        "commercial_name": "Digital Currency Services | HappyCoins",
+        "home_country": "NL",
+        "fields": [
+          {
+            "field": "passporting_countries",
+            "from": [
+              "NL"
+            ],
+            "to": [
+              "FI",
+              "NL",
+              "NO"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "3a265ef6",
+        "lei": "724500BUG93MDFGYQG03",
+        "legal_name": "Monflo B.V.",
+        "commercial_name": "Monflo, Monflow B.V.",
+        "home_country": "NL",
+        "fields": [
+          {
+            "field": "passporting_countries",
+            "from": [
+              "BE",
+              "DE",
+              "LU",
+              "NL"
+            ],
+            "to": [
+              "AT",
+              "BG",
+              "CY",
+              "CZ",
+              "DE",
+              "DK",
+              "EE",
+              "ES",
+              "FI",
+              "FR",
+              "GR",
+              "HR",
+              "HU",
+              "IE",
+              "IS",
+              "IT",
+              "LI",
+              "LT",
+              "LU",
+              "LV",
+              "MT",
+              "NL",
+              "NO",
+              "PL",
+              "PT",
+              "RO",
+              "SE",
+              "SI",
+              "SK"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cbc7c764",
+        "lei": "894500CUU8Y0ZBG8DX95",
+        "legal_name": "Webull Securities (Europe) B.V.",
+        "commercial_name": "Webull | Webull Europe | Cashify | RGLTD",
+        "home_country": "NL",
+        "fields": [
+          {
+            "field": "passporting_countries",
+            "from": [
+              "NL"
+            ],
+            "to": [
+              "AT",
+              "CZ",
+              "DE",
+              "DK",
+              "EE",
+              "ES",
+              "FI",
+              "FR",
+              "GR",
+              "HR",
+              "HU",
+              "IE",
+              "IT",
+              "LT",
+              "LU",
+              "LV",
+              "NL",
+              "NO",
+              "PL",
+              "PT",
+              "RO",
+              "SE",
+              "SI",
+              "SK"
+            ]
+          }
+        ]
+      }
+    ]
   },
   "casps": [
     {
@@ -615,7 +922,7 @@
       "commercial_name": "Validvent",
       "home_country": "AT",
       "competent_authority": "Austrian Financial Market Authority (FMA)",
-      "address": "Opernring 1/E/736, 1010 Vienna, Austria",
+      "address": "Stella-Klein-Löw-Weg 8/2.03, 1020 Vienna, Austria",
       "website": "https://validvent.com",
       "website_platform": null,
       "auth_date": "2026-04-15",
@@ -624,7 +931,7 @@
         "h"
       ],
       "passporting_countries": [],
-      "last_update": "2026-04-15",
+      "last_update": "2026-11-20",
       "comments": null,
       "entity_type": "crypto_native",
       "target_segments": [
@@ -647,7 +954,7 @@
       "commercial_name": "WhiteBIT EU",
       "home_country": "AT",
       "competent_authority": "Austrian Financial Market Authority (FMA)",
-      "address": "Stella-Klein-Löw-Weg 8 1020 Vienna, Austria",
+      "address": "Stella-Klein-Löw-Weg 8\n1020 Vienna, Austria",
       "website": "https://whitebit.eu",
       "website_platform": null,
       "auth_date": "2026-06-18",
@@ -2305,7 +2612,7 @@
       "commercial_name": "KRYPTO KNIGHT",
       "home_country": "CY",
       "competent_authority": "Cyprus Securities and Exchange Commission (CySEC)",
-      "address": "Vasilissis Freiderikis 20, El Greco House, 2nd Floor, 1066, Nicosia, Cyprus",
+      "address": "Athalassas 62, MEZZANINE Strovolos, 2012, Nicosia, Cyprus",
       "website": "https://www.krypto-knight.com",
       "website_platform": null,
       "auth_date": "2026-06-15",
@@ -2350,7 +2657,7 @@
         "SI",
         "SK"
       ],
-      "last_update": "2026-07-15",
+      "last_update": "2026-11-24",
       "comments": null,
       "entity_type": "crypto_native",
       "target_segments": [
@@ -5728,6 +6035,7 @@
         "ES",
         "FI",
         "FR",
+        "GR",
         "HR",
         "HU",
         "IE",
@@ -5736,6 +6044,7 @@
         "LI",
         "LT",
         "LU",
+        "LV",
         "MT",
         "NL",
         "NO",
@@ -5746,7 +6055,7 @@
         "SI",
         "SK"
       ],
-      "last_update": "2026-07-31",
+      "last_update": "2026-11-24",
       "comments": null,
       "entity_type": "investment_firm",
       "target_segments": [
@@ -8323,6 +8632,138 @@
       "llm_model": "claude-sonnet-4-6"
     },
     {
+      "id": "564aa73e",
+      "lei": "529900DXTOU2U9IZDY54",
+      "legal_name": "meine Volksbank Raiffeisenbank eG",
+      "commercial_name": "meine Volksbank Raiffeisenbank eG",
+      "home_country": "DE",
+      "competent_authority": "Federal Financial Supervisory Authority (BaFin)",
+      "address": "Tegernseestraße 20, 83022 Rosenheim",
+      "website": "https://www.vb-rb.de",
+      "website_platform": null,
+      "auth_date": "2026-11-18",
+      "auth_end_date": null,
+      "services": [
+        "e"
+      ],
+      "passporting_countries": [
+        "DE"
+      ],
+      "last_update": "2026-11-18",
+      "comments": null,
+      "entity_type": "bank",
+      "target_segments": [
+        "retail"
+      ],
+      "primary_products": [
+        "spot_exchange"
+      ],
+      "confidence": "high",
+      "brief_description": "meine Volksbank Raiffeisenbank eG is a traditional German cooperative bank serving retail customers in the Bavaria region, which has registered under MiCA to offer crypto-asset order execution services as an extension of its conventional banking offerings.",
+      "classification_date": "2026-11-30",
+      "llm_model": "claude-sonnet-4-6"
+    },
+    {
+      "id": "9f713b65",
+      "lei": "529900S5P5N8SBXTZG56",
+      "legal_name": "Volksbank Vechta eG",
+      "commercial_name": "Volksbank Vechta eG",
+      "home_country": "DE",
+      "competent_authority": "Federal Financial Supervisory Authority (BaFin)",
+      "address": "Falkenrotter Straße 17, 49377 Vechta",
+      "website": "https://www.vbvechta.de",
+      "website_platform": null,
+      "auth_date": "2026-11-12",
+      "auth_end_date": null,
+      "services": [
+        "e"
+      ],
+      "passporting_countries": [
+        "DE"
+      ],
+      "last_update": "2026-11-12",
+      "comments": null,
+      "entity_type": "bank",
+      "target_segments": [
+        "retail",
+        "professional"
+      ],
+      "primary_products": [
+        "spot_exchange",
+        "savings_investment"
+      ],
+      "confidence": "high",
+      "brief_description": "Volksbank Vechta eG is a traditional German cooperative bank offering a broad range of financial services to retail and private banking clients, now registered under MiCA to execute crypto-asset orders on behalf of clients.",
+      "classification_date": "2026-11-30",
+      "llm_model": "claude-sonnet-4-6"
+    },
+    {
+      "id": "4e4d1760",
+      "lei": "5299002L2ADKMUUHYE52",
+      "legal_name": "Volksbank Plochingen eG",
+      "commercial_name": "Volksbank Plochingen eG",
+      "home_country": "DE",
+      "competent_authority": "Federal Financial Supervisory Authority (BaFin)",
+      "address": "Am Fischbrunnen 8. 73207 Plochingen",
+      "website": "https://www.volksbank-plochingen.de",
+      "website_platform": null,
+      "auth_date": "2026-11-24",
+      "auth_end_date": null,
+      "services": [
+        "e"
+      ],
+      "passporting_countries": [
+        "DE"
+      ],
+      "last_update": "2026-11-24",
+      "comments": null,
+      "entity_type": "bank",
+      "target_segments": [
+        "retail"
+      ],
+      "primary_products": [
+        "spot_exchange",
+        "savings_investment"
+      ],
+      "confidence": "high",
+      "brief_description": "Volksbank Plochingen eG is a traditional German cooperative bank offering a range of retail banking products that now includes MiCA-regulated execution of crypto-asset orders on behalf of clients.",
+      "classification_date": "2026-11-30",
+      "llm_model": "claude-sonnet-4-6"
+    },
+    {
+      "id": "fd46c2ac",
+      "lei": "529900TW43QJ0F6TWD45",
+      "legal_name": "VR-Bank Ismaning Hallbergmoos Neufahrn eG",
+      "commercial_name": "VR-Bank Ismaning Hallbergmoos Neufahrn eG",
+      "home_country": "DE",
+      "competent_authority": "Federal Financial Supervisory Authority (BaFin)",
+      "address": "Bahnhofstraße 3, 85737 Ismaning",
+      "website": "https://www.vrbank-ihn.de",
+      "website_platform": null,
+      "auth_date": "2026-11-25",
+      "auth_end_date": null,
+      "services": [
+        "e"
+      ],
+      "passporting_countries": [
+        "DE"
+      ],
+      "last_update": "2025-11-25",
+      "comments": null,
+      "entity_type": "bank",
+      "target_segments": [
+        "retail"
+      ],
+      "primary_products": [
+        "spot_exchange",
+        "savings_investment"
+      ],
+      "confidence": "high",
+      "brief_description": "VR-Bank Ismaning Hallbergmoos Neufahrn eG is a traditional German cooperative bank offering a broad range of retail banking and investment services, now registered as a MiCA CASP to execute crypto-asset orders on behalf of clients.",
+      "classification_date": "2026-11-30",
+      "llm_model": "claude-sonnet-4-6"
+    },
+    {
       "id": "15eee687",
       "lei": "9845000E4A7414709361",
       "legal_name": "Penning Financial Services ApS",
@@ -9646,11 +10087,35 @@
         "j"
       ],
       "passporting_countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
         "ES",
+        "FI",
         "FR",
-        "IT"
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SI",
+        "SK"
       ],
-      "last_update": "2026-10-09",
+      "last_update": "2026-11-23",
       "comments": null,
       "entity_type": "hybrid",
       "target_segments": [
@@ -9703,6 +10168,46 @@
       "confidence": "high",
       "brief_description": "ABANCA is a traditional Spanish retail and commercial bank that has expanded into MiCA-regulated crypto-asset services, offering custody, order transmission, and transfer services for crypto-assets alongside its core banking products.",
       "classification_date": "2026-11-12",
+      "llm_model": "claude-sonnet-4-6"
+    },
+    {
+      "id": "6c47cd65",
+      "lei": "95980056YZ3H2T2ADP41",
+      "legal_name": "VENGA EUROPE, S.L.",
+      "commercial_name": "VENGA",
+      "home_country": "ES",
+      "competent_authority": "Comision Nacional del Mercado de Valores (CNMV)",
+      "address": "The Norrsken House Barcelona Passeig del Mare Nostrum 15. 08039 Barcelona",
+      "website": "https://www.venga.com",
+      "website_platform": null,
+      "auth_date": "2026-11-20",
+      "auth_end_date": null,
+      "services": [
+        "a",
+        "e",
+        "j"
+      ],
+      "passporting_countries": [
+        "DE",
+        "ES",
+        "FR",
+        "PL"
+      ],
+      "last_update": "2026-11-23",
+      "comments": null,
+      "entity_type": "crypto_native",
+      "target_segments": [
+        "retail"
+      ],
+      "primary_products": [
+        "spot_exchange",
+        "custody",
+        "staking",
+        "savings_investment"
+      ],
+      "confidence": "high",
+      "brief_description": "Venga is a MiCA-regulated Spanish crypto-native mobile app targeting retail users, offering an intuitive all-in-one platform for buying, selling, swapping, and earning yield on crypto-assets, with custody secured by Ledger Enterprise.",
+      "classification_date": "2026-11-30",
       "llm_model": "claude-sonnet-4-6"
     },
     {
@@ -19153,12 +19658,37 @@
         "j"
       ],
       "passporting_countries": [
-        "BE",
+        "AT",
+        "BG",
+        "CY",
+        "CZ",
         "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IS",
+        "IT",
+        "LI",
+        "LT",
         "LU",
-        "NL"
+        "LV",
+        "MT",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SI",
+        "SK"
       ],
-      "last_update": "2026-11-02",
+      "last_update": "2026-11-17",
       "comments": null,
       "entity_type": "hybrid",
       "target_segments": [
@@ -19352,9 +19882,37 @@
         "e"
       ],
       "passporting_countries": [
-        "NL"
+        "AT",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IS",
+        "IT",
+        "LI",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SI",
+        "SK"
       ],
-      "last_update": "2026-11-02",
+      "last_update": "2026-11-17",
       "comments": null,
       "entity_type": "investment_firm",
       "target_segments": [
@@ -19390,9 +19948,11 @@
         "j"
       ],
       "passporting_countries": [
-        "NL"
+        "FI",
+        "NL",
+        "NO"
       ],
-      "last_update": "2026-06-30",
+      "last_update": "2026-11-19",
       "comments": null,
       "entity_type": "crypto_native",
       "target_segments": [
@@ -19426,9 +19986,32 @@
         "g"
       ],
       "passporting_countries": [
-        "NL"
+        "AT",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SI",
+        "SK"
       ],
-      "last_update": "2026-09-21",
+      "last_update": "2026-11-17",
       "comments": null,
       "entity_type": "investment_firm",
       "target_segments": [
@@ -19507,6 +20090,37 @@
       "confidence": "high",
       "brief_description": "BitPay is a crypto-native company founded in the US and operating via a Dutch entity under MiCA, offering a self-custody wallet, crypto buying/swapping, and both consumer and merchant crypto payment solutions across Europe.",
       "classification_date": "2026-09-26",
+      "llm_model": "claude-sonnet-4-6"
+    },
+    {
+      "id": "46bf978d",
+      "lei": "984500503M8DF9A49333",
+      "legal_name": "Altery Connect EU B.V.",
+      "commercial_name": "Altery Connect EU B.V.",
+      "home_country": "NL",
+      "competent_authority": "Netherlands Authority for the Financial Markets (AFM)",
+      "address": "Keizersgracht 264 - 1016 EV Amsterdam - The Netherlands",
+      "website": "https://www.altery.com",
+      "website_platform": null,
+      "auth_date": "2026-11-23",
+      "auth_end_date": null,
+      "services": [
+        "c"
+      ],
+      "passporting_countries": [],
+      "last_update": "2026-11-23",
+      "comments": null,
+      "entity_type": "crypto_native",
+      "target_segments": [
+        "retail",
+        "professional"
+      ],
+      "primary_products": [
+        "spot_exchange"
+      ],
+      "confidence": "low",
+      "brief_description": "Altery Connect EU B.V. is a Netherlands-based MiCA-registered crypto-asset service provider offering exchange of crypto-assets for funds, likely targeting retail and professional users through its Altery platform.",
+      "classification_date": "2026-11-30",
       "llm_model": "claude-sonnet-4-6"
     },
     {
@@ -19861,7 +20475,7 @@
       "id": "27647ea3",
       "lei": "254900QWGNL1STBZDC19",
       "legal_name": "Uphold Digital Assets Europe, Unipessoal Lda",
-      "commercial_name": null,
+      "commercial_name": "UDAE\nUphold\nUphold Portugal\nUphold Europe",
       "home_country": "PT",
       "competent_authority": "Banco de Portugal",
       "address": "Praça Conde Agrolongo, Nº27, 1º 4700-312 Braga",
@@ -19908,7 +20522,7 @@
         "SK"
       ],
       "last_update": "2026-11-11",
-      "comments": null,
+      "comments": "Legacy VASP",
       "entity_type": "crypto_native",
       "target_segments": [
         "retail"
@@ -19923,6 +20537,74 @@
       "confidence": "high",
       "brief_description": "Uphold is a crypto-native multi-asset digital trading platform founded in 2015 that enables retail users to trade anything-to-anything across 300+ cryptocurrencies, stablecoins, and commodities, while also offering custody, staking rewards, and cross-border payment services across 140+ countries.",
       "classification_date": "2026-11-18",
+      "llm_model": "claude-sonnet-4-6"
+    },
+    {
+      "id": "b0c16f7b",
+      "lei": "529900OSVFQK3XISEQ85",
+      "legal_name": "ILIRIKA borzno posredniška hiša d.d.",
+      "commercial_name": "Ilirika",
+      "home_country": "SI",
+      "competent_authority": "Securities Market Agency (ATVP)",
+      "address": "Slovenska cesta 54A 1000 Ljubljana Slovenia",
+      "website": "https://www.ilirika.si",
+      "website_platform": null,
+      "auth_date": "2025-10-04",
+      "auth_end_date": null,
+      "services": [
+        "a",
+        "e",
+        "g",
+        "i"
+      ],
+      "passporting_countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IS",
+        "IT",
+        "LI",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SI",
+        "SK"
+      ],
+      "last_update": "2026-08-25",
+      "comments": null,
+      "entity_type": "investment_firm",
+      "target_segments": [
+        "retail",
+        "professional"
+      ],
+      "primary_products": [
+        "spot_exchange",
+        "custody",
+        "portfolio_management",
+        "advisory"
+      ],
+      "confidence": "high",
+      "brief_description": "Ilirika is a Slovenian investment firm and stockbroker with over 32 years of experience in capital markets, now extending its brokerage, custody, and portfolio management services into crypto-assets under MiCA registration.",
+      "classification_date": "2026-11-30",
       "llm_model": "claude-sonnet-4-6"
     },
     {
@@ -20586,8 +21268,8 @@
       "gdp_eur": 447000000000,
       "eea": true,
       "registered_casps": 13,
-      "passported_casps": 195,
-      "total_casps": 208
+      "passported_casps": 200,
+      "total_casps": 213
     },
     "BE": {
       "name": "Belgium",
@@ -20596,8 +21278,8 @@
       "gdp_eur": 554000000000,
       "eea": true,
       "registered_casps": 2,
-      "passported_casps": 206,
-      "total_casps": 208
+      "passported_casps": 207,
+      "total_casps": 209
     },
     "BG": {
       "name": "Bulgaria",
@@ -20606,8 +21288,8 @@
       "gdp_eur": 95000000000,
       "eea": true,
       "registered_casps": 5,
-      "passported_casps": 184,
-      "total_casps": 189
+      "passported_casps": 188,
+      "total_casps": 193
     },
     "HR": {
       "name": "Croatia",
@@ -20616,8 +21298,8 @@
       "gdp_eur": 68000000000,
       "eea": true,
       "registered_casps": 6,
-      "passported_casps": 189,
-      "total_casps": 195
+      "passported_casps": 194,
+      "total_casps": 200
     },
     "CY": {
       "name": "Cyprus",
@@ -20626,8 +21308,8 @@
       "gdp_eur": 28000000000,
       "eea": true,
       "registered_casps": 26,
-      "passported_casps": 192,
-      "total_casps": 218
+      "passported_casps": 196,
+      "total_casps": 222
     },
     "CZ": {
       "name": "Czech Republic",
@@ -20636,8 +21318,8 @@
       "gdp_eur": 290000000000,
       "eea": true,
       "registered_casps": 12,
-      "passported_casps": 191,
-      "total_casps": 203
+      "passported_casps": 196,
+      "total_casps": 208
     },
     "DK": {
       "name": "Denmark",
@@ -20646,8 +21328,8 @@
       "gdp_eur": 380000000000,
       "eea": true,
       "registered_casps": 7,
-      "passported_casps": 188,
-      "total_casps": 195
+      "passported_casps": 193,
+      "total_casps": 200
     },
     "EE": {
       "name": "Estonia",
@@ -20656,8 +21338,8 @@
       "gdp_eur": 38000000000,
       "eea": true,
       "registered_casps": 3,
-      "passported_casps": 187,
-      "total_casps": 190
+      "passported_casps": 192,
+      "total_casps": 195
     },
     "FI": {
       "name": "Finland",
@@ -20666,8 +21348,8 @@
       "gdp_eur": 275000000000,
       "eea": true,
       "registered_casps": 5,
-      "passported_casps": 189,
-      "total_casps": 194
+      "passported_casps": 195,
+      "total_casps": 200
     },
     "FR": {
       "name": "France",
@@ -20676,8 +21358,8 @@
       "gdp_eur": 2800000000000,
       "eea": true,
       "registered_casps": 36,
-      "passported_casps": 184,
-      "total_casps": 220
+      "passported_casps": 189,
+      "total_casps": 225
     },
     "DE": {
       "name": "Germany",
@@ -20685,9 +21367,9 @@
       "population": 84000000,
       "gdp_eur": 4100000000000,
       "eea": true,
-      "registered_casps": 128,
-      "passported_casps": 324,
-      "total_casps": 452
+      "registered_casps": 132,
+      "passported_casps": 333,
+      "total_casps": 465
     },
     "GR": {
       "name": "Greece",
@@ -20696,8 +21378,8 @@
       "gdp_eur": 220000000000,
       "eea": true,
       "registered_casps": 4,
-      "passported_casps": 190,
-      "total_casps": 194
+      "passported_casps": 196,
+      "total_casps": 200
     },
     "HU": {
       "name": "Hungary",
@@ -20706,8 +21388,8 @@
       "gdp_eur": 180000000000,
       "eea": true,
       "registered_casps": 1,
-      "passported_casps": 183,
-      "total_casps": 184
+      "passported_casps": 188,
+      "total_casps": 189
     },
     "IS": {
       "name": "Iceland",
@@ -20716,8 +21398,8 @@
       "gdp_eur": 25000000000,
       "eea": true,
       "registered_casps": 1,
-      "passported_casps": 163,
-      "total_casps": 164
+      "passported_casps": 166,
+      "total_casps": 167
     },
     "IE": {
       "name": "Ireland",
@@ -20726,8 +21408,8 @@
       "gdp_eur": 500000000000,
       "eea": true,
       "registered_casps": 12,
-      "passported_casps": 194,
-      "total_casps": 206
+      "passported_casps": 199,
+      "total_casps": 211
     },
     "IT": {
       "name": "Italy",
@@ -20736,8 +21418,8 @@
       "gdp_eur": 2000000000000,
       "eea": true,
       "registered_casps": 10,
-      "passported_casps": 214,
-      "total_casps": 224
+      "passported_casps": 218,
+      "total_casps": 228
     },
     "LV": {
       "name": "Latvia",
@@ -20746,8 +21428,8 @@
       "gdp_eur": 40000000000,
       "eea": true,
       "registered_casps": 12,
-      "passported_casps": 184,
-      "total_casps": 196
+      "passported_casps": 190,
+      "total_casps": 202
     },
     "LI": {
       "name": "Liechtenstein",
@@ -20756,8 +21438,8 @@
       "gdp_eur": 7000000000,
       "eea": true,
       "registered_casps": 12,
-      "passported_casps": 174,
-      "total_casps": 186
+      "passported_casps": 177,
+      "total_casps": 189
     },
     "LT": {
       "name": "Lithuania",
@@ -20766,8 +21448,8 @@
       "gdp_eur": 67000000000,
       "eea": true,
       "registered_casps": 7,
-      "passported_casps": 183,
-      "total_casps": 190
+      "passported_casps": 188,
+      "total_casps": 195
     },
     "LU": {
       "name": "Luxembourg",
@@ -20776,8 +21458,8 @@
       "gdp_eur": 80000000000,
       "eea": true,
       "registered_casps": 13,
-      "passported_casps": 196,
-      "total_casps": 209
+      "passported_casps": 200,
+      "total_casps": 213
     },
     "MT": {
       "name": "Malta",
@@ -20786,8 +21468,8 @@
       "gdp_eur": 18000000000,
       "eea": true,
       "registered_casps": 24,
-      "passported_casps": 173,
-      "total_casps": 197
+      "passported_casps": 177,
+      "total_casps": 201
     },
     "NL": {
       "name": "Netherlands",
@@ -20795,9 +21477,9 @@
       "population": 17800000,
       "gdp_eur": 1010000000000,
       "eea": true,
-      "registered_casps": 29,
-      "passported_casps": 214,
-      "total_casps": 243
+      "registered_casps": 30,
+      "passported_casps": 216,
+      "total_casps": 246
     },
     "NO": {
       "name": "Norway",
@@ -20806,8 +21488,8 @@
       "gdp_eur": 480000000000,
       "eea": true,
       "registered_casps": 6,
-      "passported_casps": 172,
-      "total_casps": 178
+      "passported_casps": 177,
+      "total_casps": 183
     },
     "PL": {
       "name": "Poland",
@@ -20816,8 +21498,8 @@
       "gdp_eur": 680000000000,
       "eea": true,
       "registered_casps": 0,
-      "passported_casps": 190,
-      "total_casps": 190
+      "passported_casps": 196,
+      "total_casps": 196
     },
     "PT": {
       "name": "Portugal",
@@ -20826,8 +21508,8 @@
       "gdp_eur": 260000000000,
       "eea": true,
       "registered_casps": 2,
-      "passported_casps": 197,
-      "total_casps": 199
+      "passported_casps": 202,
+      "total_casps": 204
     },
     "RO": {
       "name": "Romania",
@@ -20836,8 +21518,8 @@
       "gdp_eur": 300000000000,
       "eea": true,
       "registered_casps": 0,
-      "passported_casps": 183,
-      "total_casps": 183
+      "passported_casps": 188,
+      "total_casps": 188
     },
     "SK": {
       "name": "Slovakia",
@@ -20846,8 +21528,8 @@
       "gdp_eur": 115000000000,
       "eea": true,
       "registered_casps": 7,
-      "passported_casps": 188,
-      "total_casps": 195
+      "passported_casps": 193,
+      "total_casps": 200
     },
     "SI": {
       "name": "Slovenia",
@@ -20855,9 +21537,9 @@
       "population": 2100000,
       "gdp_eur": 62000000000,
       "eea": true,
-      "registered_casps": 4,
-      "passported_casps": 189,
-      "total_casps": 193
+      "registered_casps": 5,
+      "passported_casps": 194,
+      "total_casps": 199
     },
     "ES": {
       "name": "Spain",
@@ -20865,9 +21547,9 @@
       "population": 48000000,
       "gdp_eur": 1400000000000,
       "eea": true,
-      "registered_casps": 17,
-      "passported_casps": 217,
-      "total_casps": 234
+      "registered_casps": 18,
+      "passported_casps": 222,
+      "total_casps": 240
     },
     "SE": {
       "name": "Sweden",
@@ -20876,8 +21558,8 @@
       "gdp_eur": 560000000000,
       "eea": true,
       "registered_casps": 1,
-      "passported_casps": 191,
-      "total_casps": 192
+      "passported_casps": 196,
+      "total_casps": 197
     },
     "CH": {
       "name": "Switzerland",
