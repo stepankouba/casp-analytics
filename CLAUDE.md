@@ -296,7 +296,8 @@ je to, co se publikuje na GitHub Pages. Baseline se dá přepsat přes `DIFF_BAS
 (např. `DIFF_BASE_REF=HEAD~1`). Když git nebo soubor není k dispozici, krok vypíše varování
 a `app.json` nechá bez `changes` — build nikdy nespadne na chybějící baseline.
 
-Klíč porovnání je LEI (fallback `id`). Jako `modified` se hlásí jen změny registru:
+Klíč porovnání je LEI (fallback `id`). Když ESMA opraví překlep v LEI, subjekt se spáruje podle
+`legal_name` a `home_country` a nehlásí se jako odebraný a přidaný. Jako `modified` se hlásí jen změny registru:
 `services`, `passporting_countries`, `auth_end_date`, `home_country`. Změny v LLM enrichmentu
 (`brief_description`, `target_segments`, …) se ignorují, protože nejsou změnou registru.
 

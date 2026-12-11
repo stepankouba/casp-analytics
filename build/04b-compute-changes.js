@@ -110,10 +110,34 @@ function computeChanges(previous, current) {
     }
   }
 
-  const removed = [];
+  let removed = [];
   for (const [key, casp] of prevMap) {
     if (!currMap.has(key)) removed.push(pickEntry(casp));
   }
+
+  // ESMA occasionally corrects a typo in the LEI. The same entity then shows up
+  // as removed (old LEI) and added (new LEI). Pair those by legal name and home
+  // country and report only real register changes, if any.
+  const nameKey = c => `${(c.legal_name || '').trim().toLowerCase()}|${c.home_country || ''}`;
+  const addedByName = new Map(added.map(a => [nameKey(a), a]));
+  removed = removed.filter(r => {
+    const twin = addedByName.get(nameKey(r));
+    if (!twin || !r.legal_name) return true;
+    added.splice(added.indexOf(twin), 1);
+    addedByName.delete(nameKey(r));
+    const fields = diffFields(r, twin);
+    if (fields.length > 0) {
+      modified.push({
+        id: twin.id,
+        lei: twin.lei,
+        legal_name: twin.legal_name,
+        commercial_name: twin.commercial_name ?? null,
+        home_country: twin.home_country,
+        fields,
+      });
+    }
+    return false;
+  });
 
   return {
     previous_generated_at: previous.metadata?.generated_at ?? null,
